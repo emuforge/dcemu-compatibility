@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "dcemu",
+  "system": "dreamcast",
+  "system_name": "Sega Dreamcast",
+  "about": "A Sega Dreamcast emulator in Rust.",
+  "source": "emuforge/dcemu",
+  "docs": "/dcemu/",
+  "media": "/dcemu-compatibility/"
+}
